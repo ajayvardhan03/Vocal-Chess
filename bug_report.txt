@@ -1,0 +1,201 @@
+----- 05/11/24 18:12:11 -----
+Traceback (most recent call last):
+  File "c:\Users\Lekhanag\Desktop\New folder (3)\gui.py", line 269, in play_as
+    playsound("Output.mp3")
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 73, in _playsoundWin
+    winCommand(u'play {}{}'.format(sound, ' wait' if block else ''))
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 259 for command:
+        play Output.mp3 wait
+    The driver cannot recognize the specified command parameter.
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 05/11/24 18:13:15 -----
+Traceback (most recent call last):
+  File "c:\Users\Lekhanag\Desktop\New folder (3)\gui.py", line 269, in play_as
+    playsound("Output.mp3")
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 72, in _playsoundWin
+    winCommand(u'open {}'.format(sound))
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 263 for command:
+        open Output.mp3
+    The specified device is not open or is not recognized by MCI.
+
+Playing as BLACK:
+	d2d4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq d3 0 1
+-----------------------------
+
+----- 05/11/24 18:15:57 -----
+Traceback (most recent call last):
+  File "c:\Users\Lekhanag\Desktop\New folder (3)\gui.py", line 269, in play_as
+    playsound("Output.mp3")
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 72, in _playsoundWin
+    winCommand(u'open {}'.format(sound))
+  File "C:\Users\Lekhanag\AppData\Roaming\Python\Python312\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 263 for command:
+        open Output.mp3
+    The specified device is not open or is not recognized by MCI.
+
+Playing as BLACK:
+	c2c4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq c3 0 1
+-----------------------------
+
+----- 05/11/24 18:31:32 -----
+Traceback (most recent call last):
+  File "C:\Users\Lekhanag\AppData\Local\Temp\ipykernel_41280\4116055357.py", line 267, in play_as
+    playsound("Output.mp3")
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 72, in _playsoundWin
+    winCommand(u'open {}'.format(sound))
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 263 for command:
+        open Output.mp3
+    The specified device is not open or is not recognized by MCI.
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 05/11/24 18:32:51 -----
+Traceback (most recent call last):
+  File "C:\Users\Lekhanag\AppData\Local\Temp\ipykernel_32356\4116055357.py", line 267, in play_as
+    playsound("Output.mp3")
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 72, in _playsoundWin
+    winCommand(u'open {}'.format(sound))
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 263 for command:
+        open Output.mp3
+    The specified device is not open or is not recognized by MCI.
+
+Playing as BLACK:
+	e2e4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1
+-----------------------------
+
+----- 05/11/24 18:36:48 -----
+Traceback (most recent call last):
+  File "C:\Users\Lekhanag\AppData\Local\Temp\ipykernel_38184\4116055357.py", line 267, in play_as
+    playsound("Output.mp3")
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 72, in _playsoundWin
+    winCommand(u'open {}'.format(sound))
+  File "C:\ProgramData\anaconda3\Lib\site-packages\playsound.py", line 64, in winCommand
+    raise PlaysoundException(exceptionMessage)
+playsound.PlaysoundException: 
+    Error 263 for command:
+        open Output.mp3
+    The specified device is not open or is not recognized by MCI.
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 05/12/24 15:25:16 -----
+Traceback (most recent call last):
+  File "C:\Users\Lekhanag\AppData\Local\Temp\ipykernel_8376\2593708737.py", line 240, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as BLACK:
+	c2c4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq c3 0 1
+-----------------------------
+
+----- 06/25/24 12:43:40 -----
+Traceback (most recent call last):
+  File "C:\Users\Lekhanag\AppData\Local\Temp\ipykernel_26552\2593708737.py", line 240, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as WHITE:
+	h2h3 d7d5 g1f3 g8f6
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/8/7P/PPPPPPP1/RNBQKBNR b KQkq - 0 1
+	rnbqkbnr/ppp1pppp/8/3p4/8/7P/PPPPPPP1/RNBQKBNR w KQkq d6 0 2
+	rnbqkbnr/ppp1pppp/8/3p4/8/5N1P/PPPPPPP1/RNBQKB1R b KQkq - 1 2
+	rnbqkb1r/ppp1pppp/5n2/3p4/8/5N1P/PPPPPPP1/RNBQKB1R w KQkq - 2 3
+-----------------------------
+
+----- 11/26/25 13:39:23 -----
+Traceback (most recent call last):
+  File "C:\Users\akondani\AppData\Local\Temp\ipykernel_29240\2715120800.py", line 241, in play_as
+    print_board(game.board, color)
+                ^^^^^^^^^^
+AttributeError: 'Board' object has no attribute 'board'. Did you mean: 'xboard'?
+
+Playing as WHITE:
+	----- 11/26/25 14:05:21 -----
+Traceback (most recent call last):
+  File "C:\Users\akondani\AppData\Local\Temp\ipykernel_22756\2593708737.py", line 240, in play_as
+    CLOCK.tick(CLOCK_TICK)
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyboardInterrupt
+
+Playing as WHITE:
+	f2f4 d7d5 g1f3 g8f6
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq f3 0 1
+	rnbqkbnr/ppp1pppp/8/3p4/5P2/8/PPPPP1PP/RNBQKBNR w KQkq d6 0 2
+	rnbqkbnr/ppp1pppp/8/3p4/5P2/5N2/PPPPP1PP/RNBQKB1R b KQkq - 1 2
+	rnbqkb1r/ppp1pppp/5n2/3p4/5P2/5N2/PPPPP1PP/RNBQKB1R w KQkq - 2 3
+-----------------------------
+
+----- 11/28/25 14:39:54 -----
+Traceback (most recent call last):
+  File "C:\Users\akondani\AppData\Local\Temp\ipykernel_15088\2593708737.py", line 314, in play_as
+    leaving_square = coord2str(((int(text[0]) - 1) * SQUARE_SIDE, (int(text[1]) - 1) * SQUARE_SIDE),color)
+                                 ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'V'
+
+Playing as BLACK:
+	c2c4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/2P5/8/PP1PPPPP/RNBQKBNR b KQkq c3 0 1
+-----------------------------
+
+----- 11/30/25 17:30:19 -----
+Traceback (most recent call last):
+  File "C:\Users\akondani\AppData\Local\Temp\ipykernel_2236\2593708737.py", line 314, in play_as
+    leaving_square = coord2str(((int(text[0]) - 1) * SQUARE_SIDE, (int(text[1]) - 1) * SQUARE_SIDE),color)
+                                 ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'V'
+
+Playing as BLACK:
+	g1f3
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1
+-----------------------------
+
+----- 11/30/25 17:32:44 -----
+Traceback (most recent call last):
+  File "C:\Users\akondani\AppData\Local\Temp\ipykernel_2236\2593708737.py", line 314, in play_as
+    leaving_square = coord2str(((int(text[0]) - 1) * SQUARE_SIDE, (int(text[1]) - 1) * SQUARE_SIDE),color)
+                                 ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'V'
+
+Playing as BLACK:
+	e2e4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1
+-----------------------------
+
