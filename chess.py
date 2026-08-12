@@ -1145,7 +1145,7 @@ def game_ended(game):
            is_under_75_move_rule(game)
 
 def random_move(game, color):
-    return choice(legal_moves(game, color))
+    return choice(list(legal_moves(game, color)))
 
 def evaluated_move(game, color):
     best_score = win_score(color)
@@ -1430,6 +1430,5 @@ def get_book_move(game):
     move_str = next_moves.split(' ')[0]
     move = [str2bb(move_str[:2]), str2bb(move_str[-2:])]
     return move
-
 
 
